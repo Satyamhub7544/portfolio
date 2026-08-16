@@ -5,6 +5,7 @@ import { RxCross2 } from "react-icons/rx";
 import { RxArrowRight } from "react-icons/rx";
 import { gsap } from "gsap";
 import { useGSAP } from "@gsap/react";
+import { Link } from "react-router-dom";
 
 const Nav = () => {
   const tl = useRef();
@@ -43,22 +44,23 @@ const Nav = () => {
             onClick={() => tl.current?.reverse()}
             className="cross absolute right-5 text-5xl top-5 hidden"
           />
-          <a href="#">
+          <Link to="/">
             <p>Home</p>
             <RxArrowRight className=" arrow hidden" />
-          </a>
-          <a href="#">
+          </Link>
+          <Link to="/about">
             <p>About</p>
             <RxArrowRight className=" arrow hidden" />
-          </a>{" "}
-          <a href="#">
+          </Link>
+
+          <Link to="/project">
             <p>Projects</p>
             <RxArrowRight className=" arrow hidden" />
-          </a>
-          <a href="#">
+          </Link>
+          <Link to="/contact">
             <p>Contact</p>
             <RxArrowRight className=" arrow hidden" />
-          </a>{" "}
+          </Link>
         </div>
         <RiMenu4Fill
           onClick={() => {

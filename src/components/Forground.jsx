@@ -9,17 +9,24 @@ import Page4 from "../pages/Page4";
 import Page5 from "../pages/Page5";
 import { gsap } from "gsap";
 import { useGSAP } from "@gsap/react";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+gsap.registerPlugin(ScrollTrigger);
 
 const Forground = () => {
   const main = useRef();
+
   useGSAP(() => {
     const tl = gsap.timeline();
-    tl.from(main.current, {
-      y: -300,
+
+    tl.to(".card", {
       opacity: 0,
-      delay: 0.6,
-      duration: 0.5,
-      top: 0,
+      scale: 0.8,
+      scrollTrigger: {
+        trigger: main.current,
+        start: "top top",
+        end: "50% top",
+        scrub: 2,
+      },
     });
 
     tl.from(".nav", {
@@ -28,7 +35,7 @@ const Forground = () => {
       yoyo: 1,
     });
 
-    tl.from(".Card", {
+    tl.from(".card", {
       opacity: 0,
       duration: 0.5,
       stagger: 0.5,

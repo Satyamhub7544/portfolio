@@ -6,7 +6,7 @@ import { IoLocation } from "react-icons/io5";
 const Page4 = () => {
   function FormHendling() {}
   return (
-    <div className="contactmain  p-5  items-center flex flex-col text-white  font-grotesk w-full">
+    <div className="contactmain  p-5  min-h-screen  items-center flex flex-col text-white  font-grotesk w-full">
       <h2 className="text-3xl">get-in-Touch</h2>
       <div className="contact items-center justify-center flex  gap-3 w-full mt-9 flex-wrap">
         <div className="together w-100  ">

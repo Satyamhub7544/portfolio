@@ -13,7 +13,7 @@ import { TbBrandReactNative } from "react-icons/tb";
 
 const Page2 = () => {
   return (
-    <div className="skills flex text-white flex-col items-center justify-center font-grotesk  bg-[#111]/20 backdrop-blur-xs ">
+    <div className="skills  min-h-screen flex text-white flex-col items-center justify-center font-grotesk ">
       <h1 className="text-3xl text-white" >technologies-i-work-with</h1>
       <div className="tools flex text-green-500 text-5xl gap-4 flex-wrap mt-9 w-[90%]  p-5 items-center justify-center" >
         <div className="tool">

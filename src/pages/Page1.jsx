@@ -5,7 +5,7 @@ import { VscDebugConsole } from "react-icons/vsc";
 
 const Page1 = () => {
   return (
-    <div className=" page1  font-grotesk px-9 flex gap-5 justify-center  items-start  text-green-950  py-5">
+    <div className=" page1  font-grotesk px-9 flex gap-5 justify-center  items-start min-h text-green-950  py-5">
       {/*about me*/}
 
       <div className="aboutme  bg-white p-4   w-250  rounded-2xl ">

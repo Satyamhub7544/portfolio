@@ -1,5 +1,6 @@
 import { memo } from "react";
 import svg from "../assets/project.svg";
+import { FaExternalLinkAlt } from "react-icons/fa";
 
 const Projectscard = () => {
   return (
@@ -20,8 +21,11 @@ const Projectscard = () => {
           <p className="p-1 bg-green-800/30 px-2 rounded-xl">Tailwind CSS</p>
           <p className="p-1 bg-green-800/30 px-2 rounded-xl">Motion</p>
         </div>
+
+        <a href="" className="text-blue-600 text-sm flex item-center gap-3 mt-3">
+          go Live <FaExternalLinkAlt />
+        </a>
       </div>
-      
     </div>
   );
 };
