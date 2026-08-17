@@ -2,7 +2,7 @@ import { memo } from 'react';
 
 const Contact = () => {
   return (
-    <div>
+    <div className=''>
       <h2>Contact</h2>
     </div>
   );
