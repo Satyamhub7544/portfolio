@@ -75,14 +75,11 @@ body,
 
 @media (max-width:700px) {
 
-  .page1 {
+  .page1 .aboutme {
     flex-wrap: wrap;
+    width: 100%;
   }
 
-  .page1 .aboutme .aboutmebox  {
-    flex-shrink: 1;
-    flex-grow: 1;
-  }
 
   .skills{
     height:none;
@@ -177,27 +174,8 @@ body,
    }
 
  
-  .page1 .imgaesec{
-    width: 100%;
-    flex-wrap: wrap;
-    
-    justify-content: center;
-  }
-
-.page1 .aboutme {
-    width: 100%;
-    flex-wrap: wrap;
-    gap:10px;
-  }
-  .page1 .aboutme .aboutmebox  {
-    flex-shrink: 1;
-    flex-grow: 1;
-  }
-.aboutme .online{
-   flex-shrink: 1;
-    flex-grow: 1;
-}
-    
+  
+  
 }
 
 
