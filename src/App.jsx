@@ -1,6 +1,6 @@
 import { memo } from "react";
 import "./App.css";
-import Background from "./components/Background";
+
 import Forground from "./components/Forground";
 // import Allproject from "./pages/Allproject";
 // import { Routes, Route } from "react-router-dom";
@@ -14,8 +14,7 @@ const App = () => {
       {/* <Routes>
         <Route path="/allprojects" element={<Allproject />}></Route>
       </Routes> */}
-      <div className="main h-full  w-full">
-        <Background />
+      <div className="main min-h-screen">
         <Forground />
       </div>
     </>

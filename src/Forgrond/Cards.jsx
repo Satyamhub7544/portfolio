@@ -4,7 +4,7 @@ import { MdContacts } from "react-icons/md";
 
 const Cards = () => {
   return (
-    <div className="card p-5 font-grotesk flex items-center flex-col gap-4 text-green-200 fixed  top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2  rounded-2xl">
+    <div className="card p-5 font-grotesk flex items-center flex-col gap-4 text-green-200 absolute  top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2  rounded-2xl">
       <div className="name ">
         <h1 className="text-6xl text-center whitespace-nowrap">
           Hi, I,m Satyam, a <br></br>
