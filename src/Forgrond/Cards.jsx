@@ -1,6 +1,7 @@
 import { memo } from "react";
 import { RxArrowRight } from "react-icons/rx";
 import { MdContacts } from "react-icons/md";
+import { Link } from "react-router-dom";
 
 const Cards = () => {
   return (
@@ -18,12 +19,16 @@ const Cards = () => {
           building responsive web appllications
         </h2>
         <div className="viewbutton w-full   flex items-center justify-center gap-5 mt-7">
-          <button className="work p-2 bg-green-800 rounded-xl flex gap-3 items-center ">
-            View My Work <RxArrowRight />
-          </button>
-          <button className="work p-2 bg-blue-800 rounded-xl flex gap-3 items-center  ">
-            Contact Me <MdContacts />
-          </button>
+          <Link to="/projects">
+            <button className="work p-2 bg-green-800 rounded-xl flex gap-3 items-center cursor-pointer">
+              View My Work <RxArrowRight />
+            </button>
+          </Link>
+          <Link to="/contact">
+            <button className="work p-2 bg-blue-800 rounded-xl flex gap-3 items-center cursor-pointer">
+              Contact Me <MdContacts />
+            </button>
+          </Link>
         </div>
       </div>
       {/* <div className="icons flex ">

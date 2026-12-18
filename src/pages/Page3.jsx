@@ -15,12 +15,10 @@ const Page3 = () => {
       </div>
 
       <div className="allproject  ">
-        {/* <Link to="/allprojects"> */}
-          {" "}
+        
           <button className="px-6 py-3 text-white bg-blue-600 flex gap-3 items-center mt-9 rounded-2xl">
             All Projects <RxArrowRight />
           </button>
-        {/* </Link> */}
       </div>
     </div>
   );

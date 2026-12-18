@@ -53,7 +53,7 @@ const Nav = () => {
             <RxArrowRight className=" arrow hidden" />
           </Link>
 
-          <Link to="/project">
+          <Link to="/projects">
             <p>Projects</p>
             <RxArrowRight className=" arrow hidden" />
           </Link>
